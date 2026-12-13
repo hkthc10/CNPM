@@ -17,7 +17,7 @@ export const PRODUCT_CATEGORIES = [
 
 export const ORDER_STATUSES = ['Chờ xác nhận', 'Đang giao', 'Hoàn thành', 'Đã hủy'];
 
-export const WALLET_PAYMENT_METHOD = 'Ví Shop (Trừ số dư ngay)';
+export const WALLET_PAYMENT_METHOD = 'Ví TechShop (Trừ số dư ngay)';
 
 export const PAYMENT_METHODS = [
   WALLET_PAYMENT_METHOD,

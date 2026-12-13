@@ -1,4 +1,4 @@
-# Shop - Website Bán hàng Công nghệ Trực tuyến (Đồ án CNPM)
+# TechShop - Website Bán hàng Công nghệ Trực tuyến (Đồ án CNPM)
 
 Hệ thống thương mại điện tử bán thiết bị công nghệ gồm:
 - `graphql-csdl/` - Backend GraphQL (**Apollo Server 5 + `node:sqlite` 8 bảng + JWT + `scrypt`**)
@@ -46,7 +46,7 @@ Hệ thống hỗ trợ nhiều tài khoản cho mỗi vai trò và đăng nhậ
 
 - **Đăng nhập đa tab (`sessionStorage`) & dữ liệu riêng theo tài khoản**: Có thể đăng nhập nhiều tài khoản khác nhau (Customer / Staff / Admin) đồng thời trên các tab trình duyệt. Giỏ hàng, danh sách yêu thích, bảng so sánh và lịch sử xem gần đây được tách riêng theo từng tài khoản.
 - **Thông tin giao hàng mặc định**: Khách hàng có thể cập nhật số điện thoại & địa chỉ mặc định ngay ở Bước 2 sau khi đăng ký (`/signup`) hoặc trong trang Hồ sơ (`/profile`), tự động điền vào biểu mẫu thanh toán tại `/cart`.
-- **Giỏ hàng, Thanh toán, Ví Shop & Mã giảm giá**: Hiển thị danh sách mã giảm giá (`GIAM10`, `TECH500K`, `FREESHIP`) kèm thanh tìm kiếm mã, hỗ trợ **Ví Shop** (nạp tiền qua ngân hàng/MoMo/VNPay, tự động trừ số dư khi mua hàng, hoàn tiền khi hủy đơn và lưu lịch sử giao dịch trong `LICH_SU_VI`) cùng cập nhật tồn kho nguyên tử trong SQLite.
+- **Giỏ hàng, Thanh toán, Ví TechShop & Mã giảm giá**: Hiển thị danh sách mã giảm giá (`GIAM10`, `TECH500K`, `FREESHIP`) kèm thanh tìm kiếm mã, hỗ trợ **Ví TechShop** (nạp tiền qua ngân hàng/MoMo/VNPay, tự động trừ số dư khi mua hàng, hoàn tiền khi hủy đơn và lưu lịch sử giao dịch trong `LICH_SU_VI`) cùng cập nhật tồn kho nguyên tử trong SQLite.
 - **Cửa hàng & So sánh sản phẩm (`/products?tab=compare`)**: Tìm kiếm, lọc theo danh mục, thương hiệu, khoảng giá, sắp xếp, chuyển đổi chế độ Lưới/Danh sách và so sánh tối đa 3 sản phẩm theo thông số kỹ thuật.
 - **Chọn màu sắc sản phẩm**: Hiển thị bảng màu trên thẻ sản phẩm, bộ chọn màu tại `/itemDetail`, lưu theo màu trong giỏ hàng và chi tiết đơn hàng.
 - **Phân quyền & Quản trị (`/admin`)**:

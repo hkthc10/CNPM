@@ -14,7 +14,7 @@ export default function AboutUs() {
     <div>
       <section className="hero-banner p-4 p-md-5 mb-4 rounded-4 border border-secondary-subtle">
         <span className="badge text-bg-primary mb-2 px-3 py-2">Về chúng tôi</span>
-        <h1 className="h2 fw-bold mb-2">Shop - Website Bán hàng Công nghệ</h1>
+        <h1 className="h2 fw-bold mb-2">TechShop - Website Bán hàng Công nghệ</h1>
         <p className="text-secondary mb-0" style={{ maxWidth: 680 }}>
           Đồ án môn Công nghệ Phần mềm xây dựng hệ thống thương mại điện tử hoàn chỉnh: giỏ hàng, thanh toán, quản lý đơn hàng, tồn kho và thống kê doanh thu.
         </p>

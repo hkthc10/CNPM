@@ -1,4 +1,4 @@
-# Shop - Backend GraphQL (`graphql-csdl`)
+# TechShop - Backend GraphQL (`graphql-csdl`)
 
 Backend bán hàng trực tuyến sử dụng **Apollo Server 5 + SQLite tích hợp sẵn (`node:sqlite`) + JWT (`expiresIn: 7d`) + `node:crypto` (`scrypt`)**.
 

@@ -135,7 +135,7 @@ export default function Profile() {
       );
       if (data.topUpWallet) setUser(data.topUpWallet);
       await fetchData(true);
-      showToast(`Nạp thành công ${formatPrice(numeric)} vào Ví Shop!`, 'success');
+      showToast(`Nạp thành công ${formatPrice(numeric)} vào Ví TechShop!`, 'success');
     } catch (err) {
       showToast(err.message, 'danger');
     } finally {
@@ -151,14 +151,14 @@ export default function Profile() {
   const handleCancelOrder = async (order) => {
     const refunded = isWalletPaymentMethod(order.paymentMethod);
     const confirmMsg = refunded
-      ? `Bạn có chắc chắn muốn hủy đơn hàng ${order.orderCode}? Số tiền ${formatPrice(order.totalAmount)} sẽ được hoàn lại vào Ví Shop.`
+      ? `Bạn có chắc chắn muốn hủy đơn hàng ${order.orderCode}? Số tiền ${formatPrice(order.totalAmount)} sẽ được hoàn lại vào Ví TechShop.`
       : `Bạn có chắc chắn muốn hủy đơn hàng ${order.orderCode}?`;
     if (!window.confirm(confirmMsg)) return;
     try {
       await callGraphQL(`mutation CancelOrder($id: ID!) { cancelMyOrder(id: $id) }`, { id: order.id });
       if (refunded) {
         await refreshUser();
-        showToast(`Đã hủy đơn ${order.orderCode} và hoàn ${formatPrice(order.totalAmount)} vào Ví Shop!`, 'success');
+        showToast(`Đã hủy đơn ${order.orderCode} và hoàn ${formatPrice(order.totalAmount)} vào Ví TechShop!`, 'success');
       } else {
         showToast(`Đã hủy đơn hàng ${order.orderCode}`, 'info');
       }
@@ -302,7 +302,7 @@ export default function Profile() {
       {/* Ví TechShop & Nạp tiền (Mô phỏng) */}
       <div id="wallet" className="card bg-body-tertiary border-success border-opacity-50 mb-4">
         <div className="card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
-          <span className="fw-bold">Ví Shop &amp; Nạp tiền</span>
+          <span className="fw-bold">Ví TechShop &amp; Nạp tiền</span>
           <span className="badge text-bg-success fs-6">Số dư: {formatPrice(user.balance)}</span>
         </div>
         <div className="card-body">

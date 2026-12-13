@@ -85,7 +85,7 @@ export default function Cart() {
         }
       );
       if (data.topUpWallet) setUser(data.topUpWallet);
-      showToast(`Đã nạp nhanh ${formatPrice(quickTopUpAmount)} vào ví Shop!`, 'success');
+      showToast(`Đã nạp nhanh ${formatPrice(quickTopUpAmount)} vào ví TechShop!`, 'success');
     } catch (err) {
       showToast(err.message, 'danger');
     } finally {
@@ -539,7 +539,7 @@ export default function Cart() {
                         }`}
                       >
                         <div className="d-flex justify-content-between align-items-center">
-                          <span>Số dư ví Shop:</span>
+                          <span>Số dư ví TechShop:</span>
                           <strong className={walletShortfall > 0 ? 'text-warning' : 'text-success'}>
                             {formatPrice(walletBalance)}
                           </strong>

@@ -151,7 +151,7 @@ export default function Signup() {
             {step === 1 ? (
               <>
                 <div className="text-center mb-4">
-                  <h3 className="fw-bold mb-0">Đăng ký Shop</h3>
+                  <h3 className="fw-bold mb-0">Đăng ký TechShop</h3>
                 </div>
 
                 <form onSubmit={handleSignup} noValidate>

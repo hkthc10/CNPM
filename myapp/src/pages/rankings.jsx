@@ -76,7 +76,7 @@ export default function Rankings() {
         <span className="badge text-bg-warning mb-2 px-3 py-2">Cập nhật liên tục</span>
         <h1 className="h2 fw-bold mb-2">Top Sản Phẩm Bán Chạy & Đánh Giá Cao</h1>
         <p className="text-secondary small mb-0">
-          Thống kê trực tiếp từ doanh số thực tế và đánh giá của khách mua hàng tại Shop.
+          Thống kê trực tiếp từ doanh số thực tế và đánh giá của khách mua hàng tại TechShop.
         </p>
       </section>
 

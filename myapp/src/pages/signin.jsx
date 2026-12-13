@@ -106,7 +106,7 @@ export default function Signin() {
         <div className="card bg-body-tertiary border-secondary-subtle shadow">
           <div className="card-body p-4">
             <div className="text-center mb-4">
-              <h3 className="fw-bold mb-0">Đăng nhập Shop</h3>
+              <h3 className="fw-bold mb-0">Đăng nhập TechShop</h3>
             </div>
 
             <form onSubmit={handleSignin} noValidate>

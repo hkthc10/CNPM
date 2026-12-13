@@ -109,7 +109,7 @@ function NavBar() {
     <div className="container d-flex flex-column min-vh-100">
       <nav className="navbar navbar-expand-xl bg-body-tertiary border border-top-0 border-secondary-subtle px-3 sticky-top">
         <Link className="navbar-brand fw-bold d-flex align-items-center me-2 text-nowrap" to="/">
-          <span className="fs-6">Shop</span>
+          <span className="fs-6">TechShop</span>
         </Link>
 
         <button
@@ -282,7 +282,7 @@ function NavBar() {
       >
         <div className="row g-3 align-items-center">
           <div className="col-md-6 text-center text-md-start">
-            <div className="fw-semibold text-body mb-1">Shop © {new Date().getFullYear()}</div>
+            <div className="fw-semibold text-body mb-1">TechShop © {new Date().getFullYear()}</div>
             <div>Cửa hàng thiết bị công nghệ chính hãng, giao hàng nhanh và bảo hành minh bạch.</div>
           </div>
           <div className="col-md-6 d-flex flex-wrap justify-content-center justify-content-md-end gap-3">

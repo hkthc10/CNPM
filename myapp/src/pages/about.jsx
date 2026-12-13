@@ -78,7 +78,7 @@ export default function About() {
         <span className="badge text-bg-primary mb-2 px-3 py-2">Chính sách bán hàng</span>
         <h1 className="h3 fw-bold mb-2">Chính sách Giao hàng, Bảo hành & Liên hệ B2B</h1>
         <p className="text-secondary small mb-0" style={{ maxWidth: 700 }}>
-          Shop cam kết sản phẩm chính hãng 100%, giá bán minh bạch, hỗ trợ xuất hóa đơn VAT cho doanh nghiệp và chính sách đổi trả rõ ràng.
+          TechShop cam kết sản phẩm chính hãng 100%, giá bán minh bạch, hỗ trợ xuất hóa đơn VAT cho doanh nghiệp và chính sách đổi trả rõ ràng.
         </p>
       </section>
 
@@ -129,7 +129,7 @@ export default function About() {
         <div className="card-header fw-semibold">Gửi yêu cầu hỗ trợ / Báo giá doanh nghiệp</div>
         <div className="card-body p-4">
           {submittedSuccess && (
-            <div className="alert alert-success">Đã ghi nhận yêu cầu của bạn! Nhân viên Shop sẽ phản hồi sớm nhất.</div>
+            <div className="alert alert-success">Đã ghi nhận yêu cầu của bạn! Nhân viên TechShop sẽ phản hồi sớm nhất.</div>
           )}
           <form onSubmit={handleSubmit} noValidate className="row g-3">
             <div className="col-md-6">

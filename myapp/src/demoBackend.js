@@ -135,7 +135,7 @@ const DEFAULT_REVIEWS = [
   { id: '1', productId: '1', authorName: 'Nguyễn Minh Anh', rating: 5, comment: 'Đóng gói cẩn thận, giao hàng nhanh đúng hẹn, sản phẩm chính hãng nguyên seal.', createdAt: new Date(now - 86400000).toISOString() },
   { id: '2', productId: '2', authorName: 'Nguyễn Minh Anh', rating: 4, comment: 'Dùng rất mượt, nhân viên tư vấn nhiệt tình, giá bán cạnh tranh.', createdAt: new Date(now - 2 * 86400000).toISOString() },
   { id: '3', productId: '3', authorName: 'Nguyễn Minh Anh', rating: 4, comment: 'Chất lượng hoàn thiện tốt, đúng mô tả và có đầy đủ phiếu bảo hành.', createdAt: new Date(now - 3 * 86400000).toISOString() },
-  { id: '4', productId: '4', authorName: 'Nguyễn Minh Anh', rating: 5, comment: 'Rất hài lòng với trải nghiệm mua hàng tại Shop, sẽ tiếp tục ủng hộ.', createdAt: new Date(now - 4 * 86400000).toISOString() },
+  { id: '4', productId: '4', authorName: 'Nguyễn Minh Anh', rating: 5, comment: 'Rất hài lòng với trải nghiệm mua hàng tại TechShop, sẽ tiếp tục ủng hộ.', createdAt: new Date(now - 4 * 86400000).toISOString() },
   { id: '5', productId: '5', authorName: 'Nguyễn Minh Anh', rating: 4, comment: 'Chuột êm, pin lâu, kết nối nhanh nhiều thiết bị.', createdAt: new Date(now - 5 * 86400000).toISOString() },
   { id: '6', productId: '6', authorName: 'Nguyễn Minh Anh', rating: 4, comment: 'GPS bắt sóng nhanh, màn hình AMOLED sáng rõ.', createdAt: new Date(now - 6 * 86400000).toISOString() },
   { id: '7', productId: '7', authorName: 'Nguyễn Minh Anh', rating: 5, comment: 'iPad Air M2 học tập và ghi chú rất mượt.', createdAt: new Date(now - 7 * 86400000).toISOString() },
@@ -608,7 +608,7 @@ export async function callDemoGraphQL(query, variables = {}) {
         const curBalance = Number(cur.balance || 0);
         if (curBalance < totalAmount) {
           throw new Error(
-            `Số dư ví Shop không đủ (hiện có ${curBalance.toLocaleString('vi-VN')} ₫, cần ${totalAmount.toLocaleString('vi-VN')} ₫). Vui lòng nạp thêm tiền vào ví.`
+            `Số dư ví TechShop không đủ (hiện có ${curBalance.toLocaleString('vi-VN')} ₫, cần ${totalAmount.toLocaleString('vi-VN')} ₫). Vui lòng nạp thêm tiền vào ví.`
           );
         }
         cur.balance = curBalance - totalAmount;

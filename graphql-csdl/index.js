@@ -430,7 +430,7 @@ const seedDatabaseIfEmpty = () => {
       'Đóng gói cẩn thận, giao hàng nhanh đúng hẹn, sản phẩm chính hãng nguyên seal.',
       'Dùng rất mượt, nhân viên tư vấn nhiệt tình, giá bán cạnh tranh.',
       'Chất lượng hoàn thiện tốt, đúng mô tả và có đầy đủ phiếu bảo hành.',
-      'Rất hài lòng với trải nghiệm mua hàng tại Shop, sẽ tiếp tục ủng hộ.',
+      'Rất hài lòng với trải nghiệm mua hàng tại TechShop, sẽ tiếp tục ủng hộ.',
     ];
 
     const seededProducts = [];
@@ -1494,7 +1494,7 @@ const resolvers = {
           const currentBalance = Number(userWallet?.SoDu || 0);
           if (currentBalance < totalAmount) {
             throw new GraphQLError(
-              `Số dư ví Shop không đủ (hiện có ${formatVnd(currentBalance)}, cần ${formatVnd(totalAmount)}). Vui lòng nạp thêm tiền vào ví.`
+              `Số dư ví TechShop không đủ (hiện có ${formatVnd(currentBalance)}, cần ${formatVnd(totalAmount)}). Vui lòng nạp thêm tiền vào ví.`
             );
           }
           const nextBalance = currentBalance - totalAmount;
@@ -1808,5 +1808,5 @@ const { url } = await startStandaloneServer(server, {
   },
 });
 
-console.log(`Shop GraphQL Server chạy tại: ${url}`);
+console.log(`TechShop GraphQL Server chạy tại: ${url}`);
 console.log(`CSDL SQLite: ${DB_FILE}`);

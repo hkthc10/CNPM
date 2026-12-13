@@ -31,7 +31,7 @@ export default function Home() {
         }
       } catch {
         if (!cancelled) {
-          setLoadError('Không thể kết nối tới máy chủ Shop (cổng 4000).');
+          setLoadError('Không thể kết nối tới máy chủ TechShop (cổng 4000).');
         }
       } finally {
         if (!cancelled) setLoading(false);
