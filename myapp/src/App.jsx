@@ -196,14 +196,16 @@ function NavBar() {
           </ul>
 
           <div className="d-flex align-items-center gap-2 flex-wrap pt-2 pt-xl-0">
-            <Link
-              to="/cart"
-              className={`btn btn-sm text-nowrap ${location.pathname === '/cart' ? 'btn-primary' : 'btn-outline-primary'}`}
-              title="Xem giỏ hàng và thanh toán"
-            >
-              Giỏ hàng
-              {user && cartCount > 0 && <span className="badge text-bg-danger ms-1">{cartCount}</span>}
-            </Link>
+            {user && (
+              <Link
+                to="/cart"
+                className={`btn btn-sm text-nowrap ${location.pathname === '/cart' ? 'btn-primary' : 'btn-outline-primary'}`}
+                title="Xem giỏ hàng và thanh toán"
+              >
+                Giỏ hàng
+                {cartCount > 0 && <span className="badge text-bg-danger ms-1">{cartCount}</span>}
+              </Link>
+            )}
 
             <button
               type="button"
@@ -285,7 +287,7 @@ function NavBar() {
           </div>
           <div className="col-md-6 d-flex flex-wrap justify-content-center justify-content-md-end gap-3">
             <Link to="/products" className="text-decoration-none text-secondary">Sản phẩm</Link>
-            <Link to="/cart" className="text-decoration-none text-secondary">Giỏ hàng</Link>
+            {user && <Link to="/cart" className="text-decoration-none text-secondary">Giỏ hàng</Link>}
             <Link to="/rankings" className="text-decoration-none text-secondary">Bán chạy</Link>
             <Link to="/about" className="text-decoration-none text-secondary">Chính sách</Link>
             <Link to="/about-us" className="text-decoration-none text-secondary">Về chúng tôi</Link>

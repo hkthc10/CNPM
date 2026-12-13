@@ -81,9 +81,11 @@ export default function Home() {
             </form>
           </div>
           <div className="col-lg-4 d-none d-lg-flex justify-content-end gap-2">
-            <Link to="/cart" className="btn btn-outline-primary btn-sm px-3 py-2">
-              Giỏ hàng
-            </Link>
+            {user && (
+              <Link to="/cart" className="btn btn-outline-primary btn-sm px-3 py-2">
+                Giỏ hàng
+              </Link>
+            )}
             <Link to="/rankings" className="btn btn-outline-secondary btn-sm px-3 py-2">
               Bán chạy
             </Link>
